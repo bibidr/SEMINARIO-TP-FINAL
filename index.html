@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sociedad Entomológica Argentina (SEA)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout-principal">
+    <header class="header-principal">
+      <div class="contenedor-grilla">
+        <a href="#inicio"><strong>SEA</strong> — Sociedad Entomológica Argentina</a>
+        <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="#institucional">Institucional</a>
+          <a href="#especies">Especies nativas</a>
+          <a href="#actividades">Ciencia ciudadana</a>
+          <a href="#contacto">Contacto y membresía</a>
+          <a href="#sistema-diseno">Sistema de diseño</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="inicio" class="hero-seccion" aria-labelledby="titulo-hero">
+      <div class="contenedor-grilla">
+        <div class="hero-contenido">
+          <h1 id="titulo-hero">Divulgación y conservación de los insectos en Argentina.</h1>
+          <p>Plataforma abierta para acercar el estudio de los insectos y artrópodos nativos a estudiantes, docentes, naturalistas urbanos y comunidad.</p>
+          <a href="#especies" class="btn--primario">
+            <span class="icon--ui" aria-hidden="true"></span>
+            <span>Explorar guía de especies</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <main class="seccion-uno">
+      <div class="contenedor-grilla">
+        <section id="institucional" class="bloque-institucional" aria-labelledby="titulo-institucional">
+          <h2 id="titulo-institucional">Institucional — Sociedad Entomológica Argentina</h2>
+          <p>La Sociedad Entomológica Argentina (SEA) es una asociación civil sin fines de lucro dedicada al fomento, la investigación científica, la divulgación y la conservación de los insectos y artrópodos en el territorio argentino, promoviendo el acceso abierto al conocimiento y la participación comunitaria.</p>
+        </section>
+
+        <section id="especies" class="bloque-especies" aria-labelledby="titulo-especies">
+          <h2 id="titulo-especies">Guía de especies nativas</h2>
+          <div class="grid-secciones">
+            <article class="tarjeta-especie">
+              <img class="img--especie" src="data/mariposa.jpeg" alt="Mariposa bandera argentina en entorno nativo">
+              <div class="tarjeta-especie__cuerpo">
+                <span class="badge--tag">Lepidoptera · Polinizador</span>
+                <h3>Morpho epistrophus</h3>
+                <p>Mariposa nativa asociada a ambientes ribereños y selvas; cumple un rol clave en la dinámica de ecosistemas locales.</p>
+              </div>
+            </article>
+
+            <article class="tarjeta-especie">
+              <img class="img--especie" src="data/escarabajo.jpg" alt="Escarabajo nativo de suelos y bosques argentinos">
+              <div class="tarjeta-especie__cuerpo">
+                <span class="badge--tag">Coleoptera · Suelo y bosque</span>
+                <h3>Escarabajo nativo de hábito terrestre</h3>
+                <p>Participa en el reciclaje de materia orgánica y en la aireación del suelo en distintos biomas del país.</p>
+              </div>
+            </article>
+
+            <article class="tarjeta-especie">
+              <img class="img--especie" src="data/abeja.jpeg" alt="Abeja nativa polinizadora sobre flora local">
+              <div class="tarjeta-especie__cuerpo">
+                <span class="badge--tag">Hymenoptera · Ciencia ciudadana</span>
+                <h3>Abeja nativa de flora local</h3>
+                <p>Indicadora de salud ambiental y fundamental para la polinización de especies silvestres y cultivos regionales.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <section id="actividades" class="seccion-dos" aria-labelledby="titulo-actividades">
+      <div class="contenedor-grilla">
+        <div class="bloque-institucional">
+          <h2 id="titulo-actividades">Ciencia ciudadana y actividades</h2>
+          <div class="lista-eventos">
+            <article class="item-evento">
+              <span class="item-evento__fecha">Convocatoria abierta</span>
+              <h3>Registro fotográfico de insectos urbanos y periurbanos</h3>
+              <a href="#contacto" class="btn--primario">Participar</a>
+            </article>
+
+            <article class="item-evento">
+              <span class="item-evento__fecha">Recursos educativos</span>
+              <h3>Guías de observación para escuelas, docentes y naturalistas</h3>
+              <a href="#especies" class="btn--primario">Ver fichas</a>
+            </article>
+
+            <article class="item-evento">
+              <span class="item-evento__fecha">Biomonitoreo participativo</span>
+              <h3>Mapeo de polinizadores nativos en plazas y jardines</h3>
+              <a href="#contacto" class="btn--primario">Sumarme</a>
+            </article>
+
+            <article class="item-evento">
+              <span class="item-evento__fecha">Ciclo de charlas</span>
+              <h3>Introducción a la entomología y conservación de artrópodos</h3>
+              <a href="#contacto" class="btn--primario">Consultar</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion-tres" aria-labelledby="titulo-contacto">
+      <div class="contenedor-grilla">
+        <div class="bloque-institucional">
+          <h2 id="titulo-contacto">Contacto y membresía</h2>
+          <form class="form-contacto" action="#" method="post">
+            <label for="nombre">Nombre y apellido</label>
+            <input id="nombre" class="form__input" type="text" name="nombre" placeholder="Ej. Lucía Fernández">
+
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" class="form__input" type="email" name="correo" placeholder="nombre@ejemplo.com">
+
+            <label for="perfil">Perfil o interés</label>
+            <input id="perfil" class="form__input" type="text" name="perfil" placeholder="Docente, estudiante, ciencia ciudadana, membresía...">
+
+            <button type="submit" class="btn--primario">Enviar consulta</button>
+          </form>
+
+          <section id="sistema-diseno" class="bloque-ds" aria-labelledby="titulo-ds">
+            <h2 id="titulo-ds">Documentación integrada del sistema de diseño</h2>
+            <p>Variables semánticas definidas en :root, jerarquía tipográfica, espaciados, grilla de 12 columnas, container queries en <code>.tarjeta-especie</code> y componentes atómicos y moleculares.</p>
+
+            <div class="muestras-ds">
+              <div class="muestra-item">
+                <div class="swatch-color" style="background-color: var(--color-primario);"></div>
+                <strong>--color-primario</strong>: #252B27
+              </div>
+              <div class="muestra-item">
+                <div class="swatch-color" style="background-color: var(--color-secundario);"></div>
+                <strong>--color-secundario</strong>: #FF6B35
+              </div>
+              <div class="muestra-item">
+                <div class="swatch-color" style="background-color: var(--color-neutro-fondo);"></div>
+                <strong>--color-neutro-fondo</strong>: #EDECE6
+              </div>
+              <div class="muestra-item">
+                <div class="swatch-color" style="background-color: var(--color-neutro-superficie);"></div>
+                <strong>--color-neutro-superficie</strong>: #FFFFFF
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-sitio">
+      <div class="contenedor-grilla">
+        <div class="bloque-institucional">
+          <p><strong>Sociedad Entomológica Argentina (SEA)</strong> — Divulgación y conservación de insectos y artrópodos en Argentina.</p>
+          <p>TP Final Seminario adi 2026 · <a href="#sistema-diseno">Ver sistema de diseño</a></p>
+          <p>De Rito Bianca 120294/9</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
